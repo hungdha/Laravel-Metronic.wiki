@@ -1,0 +1,4 @@
+# Welcome to the Laravel-Metronic wiki!
+## Lorem ipsum dolor sit amet, consectetur adipiscinge lit.
+
+ Sed porta ligula lacus, eu tempus mauris tristique quis. Vestibulum tortor arcu, faucibus sed suscipit non, malesuada eu mauris. Cras accumsan tellus enim, eu hendrerit est egestas sed. Ut sed felis id purus ornare interdum. Cras ac diam tincidunt, rhoncus massa ac, eleifend ex. Etiam dapibus lacus vel tincidunt dapibus. Cras at maximus mauris. Integer vehicula auctor lorem, non ultricies justo suscipit ac. Ut orci arcu, viverra sit amet tempor at, ullamcorper tincidunt sem. Integer rhoncus dolor ac suscipit iaculis. Curabitur sapien est, egestas vel elit faucibus, maximus ultricies turpis. Ut dignissim ullamcorper venenatis. Sed tempus interdum ligula, sed gravida arcu mattis eu.
